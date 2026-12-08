@@ -6,7 +6,15 @@
     <atom:link href="https://star-nebula.github.io/nebula-blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>记录回忆，知识和畅想的地方</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:10:47 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:35:06 GMT</lastBuildDate>
+    <item>
+      <title>JobForge：本地求职工作台</title>
+      <link>https://star-nebula.github.io/nebula-blog/vault/作坊/jobforge-workbench.html</link>
+      <guid isPermaLink="true">https://star-nebula.github.io/nebula-blog/vault/作坊/jobforge-workbench.html</guid>
+      <pubDate>Tue, 08 Dec 2026 11:33:50 GMT</pubDate>
+      <category>作坊</category>
+      <description>本地求职工作台：简历 → 关键词 → 岗位抓取（BOSS 直聘）→ 匹配度排序，一条龙单机工具。Windows 优先，数据全落本机 SQLite。</description>
+    </item>
     <item>
       <title>AI 电商换装视频生成</title>
       <link>https://star-nebula.github.io/nebula-blog/vault/作坊/ai-tryon-video-demo.html</link>
@@ -30,14 +38,6 @@
       <pubDate>Tue, 08 Dec 2026 08:09:25 GMT</pubDate>
       <category>作坊</category>
       <description>一个出海 SaaS 品牌的 AI Agent Demo，覆盖「内容生产 → 社媒运营 → 销售转化」全链路自动化。技术栈：LangGraph + RAG 混合检索 + MCP 跨进程工具调用。</description>
-    </item>
-    <item>
-      <title>JobForge：本地求职工作台</title>
-      <link>https://star-nebula.github.io/nebula-blog/vault/作坊/jobforge-workbench.html</link>
-      <guid isPermaLink="true">https://star-nebula.github.io/nebula-blog/vault/作坊/jobforge-workbench.html</guid>
-      <pubDate>Tue, 08 Dec 2026 08:09:25 GMT</pubDate>
-      <category>作坊</category>
-      <description>本地求职工作台：简历 → 关键词 → 岗位抓取（BOSS 直聘）→ 匹配度排序，一条龙单机工具。Windows 优先，数据全落本机 SQLite。</description>
     </item>
     <item>
       <title>分类图标参考</title>
