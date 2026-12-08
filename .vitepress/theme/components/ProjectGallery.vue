@@ -83,6 +83,16 @@ const projects: Project[] = [
   // 网页笔记工作流项目（id: webnote）已于 2026-11-10 下架：项目实现已更新，
   // 原四 Agent 版文章与现状不符。新版整理完成后在此恢复卡片，并补上真实截图。
   // 旧稿留存：E:\knowledge\Archive\output\migrations\2026-11-10\blog-unpublish-webnote\
+  {
+    id: 'jobforge',
+    title: 'JobForge',
+    tagline: '本地求职工作台：简历到岗位匹配，一条龙单机跑',
+    kind: '项目',
+    stack: ['Python', 'FastAPI', 'SQLite', 'Windows UIA'],
+    metrics: ['简历 → 岗位 → 匹配一条龙', '6 状态投递看板'],
+    link: '/vault/作坊/jobforge-workbench',
+    accent: '#5aa469',
+  },
 ]
 
 const activeKind = ref<'全部' | '项目' | 'Demo'>('全部')

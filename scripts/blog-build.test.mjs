@@ -36,7 +36,8 @@ test('workshop gallery links point at real built pages', () => {
   // 原断言只证明「HTML 里有这个 href」，现在同时证明「目标页面真的构建出来了」。
   const html = decodeURI(readFileSync(join(dist, 'vault/作坊/index.html'), 'utf8'))
   // 2026-11-10：网页笔记四步工作流 下架（项目已更新，旧稿与现状不符），卡片数 4 → 3。
-  const expected = ['feedlens-project', 'glowlink-demo', 'ai-tryon-video-demo']
+  // 2026-12-08：新增 JobForge 卡片，卡片数 3 → 4。
+  const expected = ['feedlens-project', 'glowlink-demo', 'ai-tryon-video-demo', 'jobforge-workbench']
   const hrefs = [...html.matchAll(/<a href="([^"]+)" class="pg-card[^"]*"/g)].map(m => m[1])
   assert.equal(hrefs.length, expected.length, `Expected ${expected.length} gallery cards, got ${hrefs.length}`)
   for (const [i, href] of hrefs.entries()) {
