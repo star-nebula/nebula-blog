@@ -1,12 +1,20 @@
 ---
+title: GlowLink：多 Agent 社媒获客系统
+abstract: 一个出海 SaaS 品牌的 AI Agent Demo，覆盖「内容生产 → 社媒运营 → 销售转化」全链路自动化。技术栈：LangGraph + RAG 混合检索 + MCP 跨进程工具调用。
+created: 2026-07-07
+updated: 2026-12-08
+type: 教程
 tags:
   - 作坊
   - AI Agent
   - RAG
   - LangGraph
+  - MCP
 ---
 
 # GlowLink：多 Agent 社媒获客系统
+
+**在线演示**：https://star-nebula.github.io/job-demo/ ｜ **源码**：https://github.com/star-nebula/job-demo/tree/main/social-media-agent-demo
 
 > 一个出海 SaaS 品牌的 AI Agent Demo，覆盖「内容生产 → 社媒运营 → 销售转化」全链路自动化。技术栈：LangGraph + RAG 混合检索 + MCP 跨进程工具调用。
 
@@ -103,3 +111,4 @@ ContentAgent 在写帖子时，会编造「GlowLink 支持 TikTok 自动发布�
 - **源码**：[GitHub](https://github.com/star-nebula/job-demo/tree/main/social-media-agent-demo)
 - **开发方式**：全程 AI 编程工具（CodeBuddy）辅助，遵循 AI Engineering Loop
 - **技术栈**：Python / LangChain + LangGraph / Chroma / Streamlit / DeepSeek / MCP
+

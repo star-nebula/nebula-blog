@@ -16,6 +16,8 @@ tags:
 
 # AI 电商换装视频生成
 
+**在线演示**：https://star-nebula.github.io/job-demo/ ｜ **源码**：https://github.com/star-nebula/job-demo/tree/main/video-generation-demo
+
 > 面向电商内容创作场景的 AI 自动化 Demo：「产品平铺图 + 模特图 → AI换装 → 分镜视频复刻」，全云端方案，无需本地 GPU。
 
 ## 项目定位

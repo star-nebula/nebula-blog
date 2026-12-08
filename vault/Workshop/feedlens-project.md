@@ -1,4 +1,9 @@
 ---
+title: FeedLens：基于 LangGraph + DeepSeek 的多 Agent 智能信息简报系统
+abstract: 一个「AI 帮你刷信息流」的个人工具——从 RSS 订阅出发，自动采集 → 去重排序 → 生成简报 → 推送，全程由多个 LLM Agent 自主协作。
+created: 2026-07-07
+updated: 2026-12-08
+type: 教程
 tags:
   - 作坊
   - Agent
@@ -9,6 +14,8 @@ tags:
 ---
 
 # FeedLens：基于 LangGraph + DeepSeek 的多 Agent 智能信息简报系统
+
+**在线演示**：https://star-nebula.github.io/FeedLens_Agent/ ｜ **源码**：https://github.com/star-nebula/FeedLens_Agent
 
 > 一个「AI 帮你刷信息流」的个人工具——从 RSS 订阅出发，自动采集 → 去重排序 → 生成简报 → 推送，全程由多个 LLM Agent 自主协作完成。技术栈：LangGraph + DeepSeek + ChromaDB + MCP + Streamlit。
 
@@ -384,7 +391,8 @@ ChromaDB 要求同一个集合的 embedding function 必须是同一个 Python �
 ## 项目信息
 
 - **类型**：项目 / 个人工具
-- **源码**：[GitHub](https://github.com/star-nebula/job-demo/tree/main/FeedLens_Agent)
+- **源码**：[GitHub](https://github.com/star-nebula/FeedLens_Agent)
 - **开发方式**：全程 AI 编程工具（CodeBuddy）辅助，遵循 AI Engineering Loop
 - **技术栈**：Python / LangGraph / DeepSeek / ChromaDB / SQLite / Streamlit / MCP / APScheduler
 - **测试覆盖**：36 个测试脚本，覆盖全 mock 测试、向量测试、MCP 测试、集成测试
+
